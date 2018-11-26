@@ -1,1 +1,0 @@
-This guide will help you to create your first Flutter application for Android in IntelliJ IDEA IDE. Using this guide, you will learn how to install and use the Flutter plugin in IntelliJ IDE to create, run, debug a Flutter application and edit its code.
